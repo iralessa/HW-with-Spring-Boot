@@ -15,7 +15,6 @@ public class Article implements Searchable {
         this.title = title;
         this.text = text;
     }
-
     // Геттеры для доступа к полям
     public String getText() {
         return text;

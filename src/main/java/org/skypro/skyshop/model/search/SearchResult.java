@@ -12,7 +12,6 @@ public class SearchResult {
         this.name = name;
         this.contentType = contentType;
     }
-
     public static SearchResult fromSearchable(Searchable searchable) {
         return new SearchResult(
                 searchable.getId(),
@@ -20,8 +19,6 @@ public class SearchResult {
                 searchable.getContentType()
         );
     }
-
-
     public String getName() {
         return name;
     }
@@ -33,4 +30,5 @@ public class SearchResult {
     public UUID getId() {
         return id;
     }
+
 }

@@ -58,12 +58,10 @@ public class StorageService {
                 5000,
                 50
         ));
-
         addProduct(new FixPriceProduct(
                 "Книга",
                 UUID.randomUUID()
                 ));
-
         // Статьи
         addArticle(new Article(
                 UUID.randomUUID(),
