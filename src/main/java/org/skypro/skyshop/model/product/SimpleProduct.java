@@ -14,6 +14,7 @@ public class SimpleProduct extends Product {
         }
         this.price = price; // Сохраняем цену в поле класса
     }
+
     // Переопределяем абстрактный метод getPrice()
     @Override
     public int getPrice() {

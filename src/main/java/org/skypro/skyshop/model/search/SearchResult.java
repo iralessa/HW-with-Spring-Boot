@@ -22,6 +22,7 @@ public class SearchResult {
     public String getName() {
         return name;
     }
+
     public String getContentType() {
         return contentType;
     }

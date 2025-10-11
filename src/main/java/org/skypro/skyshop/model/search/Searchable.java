@@ -13,6 +13,7 @@ public interface Searchable {
     // Возвращает имя Searchable-объекта
     String getName();
     // метод для строкового представления
+
     default String getStringRepresentation() {
         return getName() + " — " + getContentType();
     }

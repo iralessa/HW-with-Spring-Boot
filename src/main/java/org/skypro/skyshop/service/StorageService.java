@@ -103,6 +103,7 @@ public class StorageService {
                 "Цветы для жизни и ради жизни",
                 "Цветная жизнь..."
         ));
+
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Для жизни и ради жизни цветы",

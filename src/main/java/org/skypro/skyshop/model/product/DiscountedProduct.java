@@ -17,6 +17,7 @@ public class DiscountedProduct extends Product {
             throw new IllegalArgumentException("Процент скидки для продукта " + name + " должен быть в диапазоне от 0 до 100 включительно");
         }
     }
+
     @Override
     public int getPrice() {
         int discountAmount = (int) (this.basePrice * (this.discountPercentage / 100.0));
