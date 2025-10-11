@@ -68,49 +68,41 @@ public class StorageService {
                 "Как выбрать кроссовки",
                 "Подробное руководство по выбору спортивной обуви..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Фрукты - наши друзья",
                 "Обзор полезных свойств яблок, бананов и других фруктов..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Арбузная диета",
                 "Вся польза арбузной диеты..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Ананасовый сок! Самая полезная статья про тропические фрукты",
                 "Польза ананасового сока..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Выбор правильной обуви для бега",
                 "Кроссовки беговые..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Книга - лучший друг",
                 "Польза от раннего чтения..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Цветы для жизни и ради жизни",
                 "Цветная жизнь..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Цветы для жизни и ради жизни",
                 "Цветная жизнь..."
         ));
-
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Для жизни и ради жизни цветы",

@@ -9,7 +9,6 @@ public abstract class Product implements Searchable {
     private final UUID id;
     private final String name;
     private final int price;
-
     public Product(UUID id, String name, int price) {
         this.id = id;
         this.name = name;
@@ -19,7 +18,6 @@ public abstract class Product implements Searchable {
             throw new IllegalArgumentException("Название продукта не может быть пустым, null или состоять только из пробелов"+ "цена продукта"+ getPrice());
         }
     }
-
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;

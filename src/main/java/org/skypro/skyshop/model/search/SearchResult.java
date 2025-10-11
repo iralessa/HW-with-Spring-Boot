@@ -22,11 +22,9 @@ public class SearchResult {
     public String getName() {
         return name;
     }
-
     public String getContentType() {
         return contentType;
     }
-
     public UUID getId() {
         return id;
     }

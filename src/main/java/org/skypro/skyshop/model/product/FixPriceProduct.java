@@ -19,7 +19,6 @@ public class FixPriceProduct extends Product {
     }
     @Override
     public String toString() {
-
         return "Товар с фиксированной ценой -  " + getName() + ": Фиксированная цена " + getPrice()+ " руб.";
     }
 
