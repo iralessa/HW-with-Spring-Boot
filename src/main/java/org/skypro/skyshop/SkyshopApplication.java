@@ -8,7 +8,6 @@ import org.springframework.web.context.annotation.SessionScope;
 
 @SpringBootApplication
 public class SkyshopApplication {
-
 	public static void main(String[] args) {
 		SpringApplication.run(SkyshopApplication.class, args);
 	}

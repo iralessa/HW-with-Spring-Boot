@@ -17,6 +17,7 @@ public class SearchService {
         this.storageService = storageService;
     }
 
+
     public List<SearchResult> search(String pattern) {
         return storageService.getAllSearchable()
                 .stream()

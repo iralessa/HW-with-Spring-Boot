@@ -10,6 +10,7 @@ public class FixPriceProduct extends Product {
         super(id, name,FIXED_PRICE);
     }
 
+
     @Override
     public int getPrice() {
         return FIXED_PRICE;

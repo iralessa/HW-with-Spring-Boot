@@ -14,6 +14,7 @@ public interface Searchable {
     String getName();
     // метод для строкового представления
 
+
     default String getStringRepresentation() {
         return getName() + " — " + getContentType();
     }

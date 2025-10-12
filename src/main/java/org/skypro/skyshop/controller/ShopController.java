@@ -56,7 +56,6 @@ public class ShopController {
             return "Ошибка: продукт с указанным ID не найден";
         }
     }
-
     @GetMapping("/basketuser")
     public UserBasket getUserBasket()throws JsonProcessingException {
         // логика получения корзины

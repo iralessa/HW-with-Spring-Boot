@@ -16,7 +16,6 @@ public final class BasketItem {
         this.product = product;
         this.quantity = quantity;
     }
-
     public Product getProduct() {
         return product;
     }

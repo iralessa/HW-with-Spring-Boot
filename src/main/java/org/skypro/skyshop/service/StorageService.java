@@ -110,8 +110,6 @@ public class StorageService {
                 "Цветная жизнь..."
         ));
     }
-
-
     private void addProduct(Product product) {
         products.put(product.getId(), product);
     }

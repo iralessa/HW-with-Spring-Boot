@@ -7,7 +7,6 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
-
 @SessionScope // Обеспечивает создание отдельного экземпляра корзины для каждой сессии
 // Данные корзины будут сохраняться в течение всей сессии пользователя
 public class ProductBasket {
