@@ -3,12 +3,12 @@ package org.skypro.skyshop.model.article;
 import org.skypro.skyshop.model.search.Searchable;
 import java.util.Objects;
 import java.util.UUID;
+
 public class Article implements Searchable {
     // Добавляем поле id
     private final UUID id;
     private final String title;
     private final String text;
-
     public Article(UUID id, String title, String text) {
         this.id = id;
         this.title = title;

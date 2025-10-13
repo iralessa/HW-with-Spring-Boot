@@ -9,6 +9,8 @@ public class FixPriceProduct extends Product {
     public FixPriceProduct(String name, UUID id) {
         super(id, name,FIXED_PRICE);
     }
+
+
     @Override
     public int getPrice() {
         return FIXED_PRICE;

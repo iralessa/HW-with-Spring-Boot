@@ -103,19 +103,22 @@ public class StorageService {
                 "Цветы для жизни и ради жизни",
                 "Цветная жизнь..."
         ));
+
         addArticle(new Article(
                 UUID.randomUUID(),
                 "Для жизни и ради жизни цветы",
                 "Цветная жизнь..."
         ));
     }
-
-
     private void addProduct(Product product) {
         products.put(product.getId(), product);
     }
 
     private void addArticle(Article article) {
         articles.put(article.getId(), article);
+    }
+
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(products.get(id));
     }
 }

@@ -5,6 +5,7 @@ import org.skypro.skyshop.model.search.Searchable;
 import java.util.Objects;
 import java.util.UUID;
 
+
 public abstract class Product implements Searchable {
     private final UUID id;
     private final String name;
@@ -18,6 +19,7 @@ public abstract class Product implements Searchable {
             throw new IllegalArgumentException("Название продукта не может быть пустым, null или состоять только из пробелов"+ "цена продукта"+ getPrice());
         }
     }
+
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
