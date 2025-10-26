@@ -1,5 +1,6 @@
 package org.skypro.skyshop.service;
 
+import org.skypro.skyshop.exception.NoSuchProductException;
 import org.skypro.skyshop.model.basket.BasketItem;
 import org.skypro.skyshop.model.basket.ProductBasket;
 import org.skypro.skyshop.model.basket.UserBasket;
@@ -21,30 +22,21 @@ public class BasketService {
 
     // Метод добавления товара в корзину
     public void addProductToBasket(UUID id) {
-        Optional<Product> product = storageService.getProductById(id);
-
-        if (!product.isPresent()) {
-            throw new IllegalArgumentException("Товар с таким ID не найден");
+        Product product = storageService.getProductById(id);
+        if (product == null) {
+            throw new NoSuchProductException("Товар не найден");
         }
-
         productBasket.addProduct(id);
     }
-
     // Метод получения корзины пользователя
     public UserBasket getUserBasket() {
         Map<UUID, Integer> productsMap = productBasket.getProducts();
 
         List<BasketItem> basketItems = productsMap.entrySet().stream()
-                .map(entry -> {
-                    Optional<Product> product = storageService.getProductById(entry.getKey());
-                    if (product.isPresent()) {
-                        return new BasketItem(product.get(), entry.getValue());
-                    }
-                    return null;
-                })
-                .filter(Objects::nonNull)
+                .map(entry -> new BasketItem(storageService.getProductById(entry.getKey()), entry.getValue()))
                 .collect(Collectors.toList());
 
         return new UserBasket(basketItems);
     }
+
 }
